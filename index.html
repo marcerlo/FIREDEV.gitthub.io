@@ -1,44 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<meta charset="UTF-8"/>
-<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<!-- Preconexiones -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" />
 
-<!-- 🔥 PRECONNECT (conexión más rápida a CDNs) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://cdnjs.cloudflare.com">
-<link rel="preconnect" href="https://unpkg.com">
+<!-- Tipografías -->
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" as="style" onload="this.rel='stylesheet'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" /></noscript>
 
-<!-- 🔥 GOOGLE FONTS (no bloquea render) -->
-<link rel="preload"
-href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap"
-as="style"
-onload="this.rel='stylesheet'">
+<!-- Ícono -->
+<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" as="style" onload="this.rel='stylesheet'" />
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" /></noscript>
 
-<!-- 🔥 CSS externos sin bloquear pantalla -->
-<link rel="preload" href="https://unpkg.com/aos@2.3.1/dist/aos.css" as="style" onload="this.rel='stylesheet'">
+<link rel="stylesheet" href="css/estilos.css" />
 
-<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" as="style" onload="this.rel='stylesheet'">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/marcerlo/Recursos-de-Imagenes@main/assets-portafolio-firedev/favi.webp" />
 
-<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" as="style" onload="this.rel='stylesheet'">
+<meta name="author" content="Nicolas Pintado" />
+<meta name="description" content="Firedev, fundada en 2020, es un emprendimiento tecnológico que desarrolla soluciones digitales para empresas y educación." />
+<meta name="robots" content="index, follow" />
+<meta name="google-site-verification" content="J43H4pxzNSL0Cq3k5XNvZCjZVFyzoagoElYc6fJmvvs" />
 
-<!-- TU CSS -->
-<link rel="stylesheet" href="estilos.css">
+<title>FIREDEV — Diseño y Desarrollo Web</title>
 
-
-<!-- favicon -->
-<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/marcerlo/Recursos-de-Imagenes@main/assets-portafolio-firedev/favi.webp">
-
-<!-- SEO -->
-<meta name="author" content="Nicolas Pintado"> 
-<meta name="description" content="Firedev, fundada en 2020, es un emprendimiento tecnológico innovador que desarrolla soluciones digitales para empresas y educación.">
-<meta name="robots" content="index, follow">
-<meta name="google-site-verification" content="J43H4pxzNSL0Cq3k5XNvZCjZVFyzoagoElYc6fJmvvs"/>
-
-<title>FIREDEV - Diseñamos Páginas Webs para Empresas</title>
+<!-- Evita parpadeo de tema al cargar -->
+<script>
+  (function () {
+    var saved = localStorage.getItem("firedev-theme");
+    if (saved === "light") document.documentElement.setAttribute("data-theme", "light");
+  })();
+</script>
 
 <!-- Microsoft Clarity -->
 <script>
@@ -57,783 +54,208 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-VXXQWTCJ0P');
 </script>
-
 </head>
+
 <body>
-<!-- 🔥 JAVASCRIPT diferido (NO bloquea carga) -->
-<script   src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script  src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-<script  src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
-      <!-- Modo Nocturno-->
-<script>
-const Modosc = () =>{
-    let mod = document.getElementById("modo");
-    let contenido = document.getElementsByClassName("conte-oscuro");
-    let textBlack = document.getElementsByClassName("text-black");
-    let img = document.getElementById("modo-img");
-    let inputblack = document.getElementsByClassName("input-black");
 
-    if (mod.value === "☀️") {
+<div class="grain"></div>
+<button class="scroll-up-btn" aria-label="Subir al inicio"><i class="fas fa-arrow-up"></i></button>
 
-        mod.value = "🌒";
-        img.style.boxShadow = "15px 15px 50px #3533cd";
+<!-- ===== NAV ===== -->
+<header class="navbar">
+  <div class="wrap navbar__inner">
+    <a href="#top" class="logo">FIRE<span>DEV</span><i class="logo__dot"></i></a>
 
-        Array.from(contenido).forEach(e => {
-            e.style.background = "#111";
-            e.style.boxShadow = "0px -128px 100px #111";
-        });
+    <nav class="menu" id="menu">
+      <a href="#about" class="menu__link" data-num="01">Nosotros</a>
+      <a href="#servicios" class="menu__link" data-num="02">Servicios</a>
+      <a href="#skill" class="menu__link" data-num="03">Habilidades</a>
+      <a href="#proyecto" class="menu__link" data-num="04">Portafolio</a>
+      <a href="#contact" class="menu__link" data-num="05">Contacto</a>
+    </nav>
 
-        Array.from(textBlack).forEach(e => {
-            e.style.color = "white";
-        });
-
-        Array.from(inputblack).forEach(e => {
-            e.style.color = "white";
-        });
-
-    } else if(mod.value === "🌒") {
-
-        mod.value = "☀️";
-        img.style.boxShadow = "initial";
-
-        Array.from(contenido).forEach(e => {
-            e.style.background = "white";
-            e.style.boxShadow = "none";
-        });
-
-        Array.from(textBlack).forEach(e => {
-            e.style.color = "black";
-        });
-
-        Array.from(inputblack).forEach(e => {
-            e.style.color = "black";
-        });
-    }
-}
-</script>
-    <!-- Carrusel nombre a dots para SEO -->
-<script>
-$(document).ready(function () {
-
-  var $carousel = $('.carrusel');
-
-  // Cuando OWL termina de crear el carrusel
-  $carousel.on('initialized.owl.carousel changed.owl.carousel', function () {
-
-    var $dots = $(this).find('.owl-dots .owl-dot');
-
-    $dots.each(function (index) {
-      $(this).attr('aria-label', 'Ir a la diapositiva ' + (index + 1));
-
-      if ($(this).hasClass('active')) {
-        $(this).attr('aria-current', 'true');
-      } else {
-        $(this).removeAttr('aria-current');
-      }
-    });
-
-  });
-
-});
-</script>
-
-    <div class="scroll-up-btn">
-        <i class="fas fa-angle-up"></i>
+    <div class="navbar__actions">
+      <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button id="menu-btn" class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
+  </div>
+</header>
 
-    <!-- navegador -->
-   <nav class="navbar">
-<div class="conteiner--ancho">
+<!-- ===== HERO ===== -->
+<section class="home" id="top">
+  <div class="home__glow home__glow--a"></div>
+  <div class="home__glow home__glow--b"></div>
 
-  <div class="conteiner--ancho_logo"><a href="">FIRE<span>DEV.</span></a></div>
-  <ul  class="conteiner--menu">
-      <li><a href="#" class="menu-btn">Inicio</a></li>
-      <li><a href="#about" class="menu-btn">FIREDEV</a></li>
-      <li><a href="#servicios" class="menu-btn">Servicios</a></li>
-      <li><a href="#skill" class="menu-btn">Habilidades</a></li>
-      <li><a href="#proyecto" class="menu-btn">Portafolio</a></li>
-      <li><a href="#contact" class="menu-btn">Contactos</a></li>
-      <li class="menu-btn"><input id="modo" class="modo" onclick="Modosc()" type="button" value="☀️"/></li> 
+  <div class="wrap home__inner">
+    <div class="home__grid">
+      <div class="home__content">
+        <p class="home__eyebrow" data-reveal>&lt; hola, mi nombre es /&gt;</p>
+        <h1 class="home__name" data-reveal>Nicolas Pintado</h1>
+        <p class="home__role" data-reveal>Y también soy <span class="typing" id="typed-roles"></span><span class="cursor">_</span></p>
+        <div class="home__cta" data-reveal>
+          <a href="https://wa.me/+51902617118/?text=Hola%20estoy%20interesado%20en%20sus%20servicios" target="_blank" rel="noopener noreferrer" class="btn btn--fire">Conversemos por WhatsApp</a>
+          <a href="#proyecto" class="btn btn--ghost">Ver portafolio</a>
+        </div>
+      </div>
 
-  </ul>
-  <!-- Boton de menu de fontaweson -->
-  <div class="menu-btn">
-    <i class='fa fa-bars'></i>
-</div>
-</div>
-
-</nav>
-<!-- seccion de inicio -->
-
-<section class="home" id="particles-js" >
-
-<div class="conteiner--ancho"  data-aos="zoom-in" >
-<div class="home--container">
-<div class="tex-1">Hola, mi nombre es</div>
-<div class="tex-2" >Nicolas Pintado</div>
-<div class="tex-3">Y tambien soy <span class="typing"></span></div>
-<a href="https://wa.me/+51902617118/?text=Hola%20estoy%20interesado%20en%20sus%20servicios" target="_blank">Disponible</a>
-</div>
-</div>
+      <div class="home__terminal" data-reveal>
+        <div class="term__bar"><span></span><span></span><span></span><em>firedev.js</em></div>
+        <div class="term__body">
+          <p><span class="tok-key">const</span> <span class="tok-var">dev</span> = {</p>
+          <p>&nbsp;&nbsp;nombre: <span class="tok-str">"Nicolas Pintado"</span>,</p>
+          <p>&nbsp;&nbsp;empresa: <span class="tok-str">"FIREDEV"</span>,</p>
+          <p>&nbsp;&nbsp;stack: [<span class="tok-str">"HTML"</span>, <span class="tok-str">"CSS"</span>, <span class="tok-str">"JS"</span>],</p>
+          <p>&nbsp;&nbsp;disponible: <span class="tok-bool">true</span></p>
+          <p>};</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<!-- section sobre mi  -->
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="wrap">
+    <p class="section__num">01 // nosotros</p>
+    <h2 class="section__title">FIREDEV <em>Solution</em></h2>
 
-<section class="about conte-oscuro" id="about">
-
-    <div class="conteiner--ancho">
-        <h1 class="about--title text-black">FIREDEV SOLUTION</h1>
-        <div class="about--contenido" data-aos="zoom-in">
-            <div class="about--columnas">
-
-               <img id="modo-img" src="https://cdn.jsdelivr.net/gh/marcerlo/Recursos-de-Imagenes@main/assets-portafolio-firedev/nicolas.avif" alt="porta-nico">
-            </div>
-            <div class="about--descripcion" data-aos="zoom-in">
-                <div class="text text-black">Servicios en  <span class="typing-2"></span></div>
-                <p class="text-black"> ♥ FIREDEV SOLUTION ♥ es un emprendimiento tecnológico innovador enfocado en el desarrollo de soluciones digitales para necesidades empresariales y educativas. Fundada en 2020, la empresa ha venido creciendo de manera constante, ganando experiencia y la confianza de sus clientes en el ámbito tecnológico.</p>
-                    <a href="https://wa.me/51902617118" target="_blank">Contáctenos Ahora</a>
-                    
-   
-
-            </div>
-            </div>
+    <div class="about__grid">
+      <div class="about__media" data-reveal>
+        <img src="https://cdn.jsdelivr.net/gh/marcerlo/Recursos-de-Imagenes@main/assets-portafolio-firedev/nicolas.avif" alt="Nicolas Pintado, fundador de FIREDEV" />
+      </div>
+      <div class="about__text" data-reveal>
+        <p class="about__lead">Servicios en <span class="typing" id="typed-services"></span></p>
+        <p>FIREDEV Solution es un emprendimiento tecnológico enfocado en el desarrollo de soluciones digitales para necesidades empresariales y educativas. Fundada en 2020, la empresa ha crecido de forma constante, ganando experiencia y la confianza de sus clientes.</p>
+        <a href="https://wa.me/51902617118" target="_blank" rel="noopener noreferrer" class="btn btn--fire">Contáctanos ahora</a>
+      </div>
     </div>
-    </section>
+  </div>
+</section>
 
-    <!-- -----servicios--- -->
+<!-- ===== SERVICIOS ===== -->
+<section class="section section--alt" id="servicios">
+  <div class="wrap">
+    <p class="section__num">02 // servicios</p>
+    <h2 class="section__title">Lo que <em>hago</em></h2>
 
-    <section class="servicios" id="servicios">
+    <div class="serv__grid">
+      <article class="serv__card" data-reveal>
+        <span class="serv__tag">// 01</span>
+        <i class="fas fa-paint-brush"></i>
+        <h3>Diseño web</h3>
+        <p>Sitios dinámicos trabajados con WordPress, plantillas propias o un framework web a medida.</p>
+      </article>
+      <article class="serv__card" data-reveal>
+        <span class="serv__tag">// 02</span>
+        <i class="fas fa-chart-line"></i>
+        <h3>Publicidad</h3>
+        <p>Tu web como vitrina: información clara de tu emprendimiento para todo el público que te visita.</p>
+      </article>
+      <article class="serv__card" data-reveal>
+        <span class="serv__tag">// 03</span>
+        <i class="fas fa-code"></i>
+        <h3>Desarrollo web</h3>
+        <p>Lógica de programación en JavaScript junto con React y algo de realidad aumentada.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-        <div class="conteiner--ancho">
-            <h2 class="serv--title"> Mis Servicios</h2>
-            <div class="serv--contenido">
-<!-- primer card -->
-                <div class="serv--card" data-aos="flip-left" >
-                  <div class="serv--box">
-                        <i class="fas fa-paint-brush"></i>
-                        <div class="text">Diseño web</div>
-                        <p>Realizo sitios web dinamicos trabajando juntamente elaborando con WORDPRESS Plantillas o Framework Web.</p>
-                  </div> 
-                </div>
-<!-- segunda card -->
-                <div class="serv--card" data-aos="flip-left">
-                    <div class="serv--box">
-                          <i class="fas fa-chart-line"></i>
-                          <div class="text">Publicidad</div>
-                          <p>Los sitios web brinda información de su emprendimiento,  para el publico en general que interactua con el sitio web.</p>
-                    </div> 
-                  </div>
-<!-- tercera card -->         
-                    <div class="serv--card" data-aos="flip-left">
-                        <div class="serv--box">
-                            <i class="fas fa-code"></i>
-                            <div class="text">Desarrollo web</div>
-                            <p>Realizo logica de programación con JS juntamente con el framework 
-                                React y tecnologia en realidad aumentada.</p>
-                        </div> 
-                    </div>          
+<!-- ===== HABILIDADES ===== -->
+<section class="section" id="skill">
+  <div class="wrap">
+    <p class="section__num">03 // habilidades</p>
+    <h2 class="section__title">Mis <em>habilidades</em></h2>
 
+    <div class="skill__grid">
+      <div class="skill__text" data-reveal>
+        <p>Cuento con conocimientos en Microsoft Office, bases de datos MySQL, HTML5, Figma, GitHub, Eco 3D, JavaScript, React y WordPress (plugins / Elementor).</p>
+        <p>Actualmente laboro como diseñador y desarrollador web en las empresas ExcelData y ED Creativos.</p>
+      </div>
 
-            </div>
+      <div class="skill__bars" data-reveal>
+        <div class="bar"><div class="bar__top"><span>HTML</span><span>100%</span></div><div class="bar__track"><div class="bar__fill" style="--val:100%"></div></div></div>
+        <div class="bar"><div class="bar__top"><span>CSS</span><span>100%</span></div><div class="bar__track"><div class="bar__fill" style="--val:100%"></div></div></div>
+        <div class="bar"><div class="bar__top"><span>WordPress</span><span>100%</span></div><div class="bar__track"><div class="bar__fill" style="--val:100%"></div></div></div>
+        <div class="bar"><div class="bar__top"><span>JavaScript</span><span>100%</span></div><div class="bar__track"><div class="bar__fill" style="--val:100%"></div></div></div>
+        <div class="bar"><div class="bar__top"><span>MySQL</span><span>100%</span></div><div class="bar__track"><div class="bar__fill" style="--val:100%"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PORTAFOLIO ===== -->
+<section class="section section--alt" id="proyecto">
+  <div class="wrap">
+    <p class="section__num">04 // portafolio</p>
+    <h2 class="section__title">Nuestro <em>portafolio</em></h2>
+    <p class="section__sub">Pasa el cursor sobre cada proyecto para ver el sitio publicado.</p>
+
+    <div class="port__grid" id="port-grid"></div>
+
+    <button id="port-more" class="btn btn--ghost port__more">Ver más proyectos</button>
+  </div>
+</section>
+
+<!-- ===== CONTACTO ===== -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <p class="section__num">05 // contacto</p>
+    <h2 class="section__title">Contácta<em>me</em></h2>
+
+    <div class="contact__grid">
+      <div class="contact__info" data-reveal>
+        <p class="contact__lead">Disponibilidad del servicio de lunes a viernes.</p>
+
+        <div class="contact__row">
+          <i class="fas fa-mobile-alt"></i>
+          <div><span class="contact__label">Celular</span><a href="tel:+51902617118">(51) 902 617 118</a></div>
         </div>
-        </section>
-
-        <!-- ---section de habilidades--- -->
-
-        <section class="skill conte-oscuro" id="skill">
-            <div class="conteiner--ancho">
-                <h2 class="skill--title text-black">Habilidades</h2>
-                <div class="skill--content">
-                    <div class="column left" data-aos="zoom-in">
-                      <div class="text text-black">Mis habilidades y experiencias.</div>
-                      <p class="text-black">Cuento con la siguientes habilidades y conocimientos MICROSOFT OFFICE, base de datos MySQL, HTML5, Figma, Github, Eco 3D, javaScript, React y WordPress (Plugins - Elementor).
-                       Actualemente Laboro como Diseñador y Desarollador web Profesional en las empresas ExcelData & ED Creativos. 
-                    </p>
-
-                    </div>
-                    <div class="column rigth" data-aos="zoom-in">
-                       
-                       <!-- SECCION DE HTML -->
-                        <div class="skill--bars">
-                          <div class="skill--infor">
-                                    <span class="text-black">HTML</span>
-                                    <span class="text-black">100%</span>
-
-                                </div>
-                                <div class="line html"></div>
-                        </div>
-
-                      <!-- SECCCION CSS -->
-
-                        <div class="skill--bars">
-
-                         <div class="skill--infor">
-                             <span class="text-black">CSS</span>
-                             <span class="text-black">100%</span>
-      
-                        </div>
-                        <div class="line css"></div>
-                      
-                        </div>
-                         <!-- SECCCION WORDPRESS -->
-
-                        <div class="skill--bars">
-
-                         <div class="skill--infor">
-                             <span class="text-black">WordPress</span>
-                             <span class="text-black">100%</span>
-      
-                        </div>
-                        <div class="line css"></div>
-                      
-                        </div>
-
-                        <!-- SECCCION JAVASCRITP -->
-                         <div class="skill--bars">
-                         <div class="skill--infor">
-                        <span class="text-black">JAVASCRITP</span>
-                        <span class="text-black">100%</span>
-                  
-                         </div>
-                         <div class="line javascritp"></div>
-                         </div>
-
-                           <!-- SECCCION MySQL-->
-                         <div class="skill--bars">
-                         <div class="skill--infor">
-                        <span class="text-black">MYSQL</span>
-                        <span class="text-black">100%</span>
-                              
-                        </div>
-                        <div class="line mysql"></div>
-                     </div>
-            
-
-
-                    </div>
-                </div>
-             </div>
-         </section>
-
-
-         <!-- seccion de Proyectos -->
-         
-         <section class="proyecto" id="proyecto">
-
-            <div class="conteiner--ancho">
-                <h2 class="proyecto--title" data-aos="zoom-in-up">Nuestros Portafolio</h2>
-                <div class="carrusel  owl-carousel" >
-
-
-  
-                 <!-- carta de  URMA HOME DECO-->
-                 <div class="card">
-                     <div class="box">
-                    <a href="https://urmahomedeco.com/" target="_blank"> <img style="background-color: white;"src="https://urma.pe/wp-content/uploads/2022/10/cropped-favicon-180x180.png" alt="urma"></a>
-                     <div class="text">URMA HOME DECO</div>
-                     <p>Tienda de Cojines</p>
-                     <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                 </div>
-                 </div>
-
-                 
-                 <!-- carta de  ALL SUPPORT-->
-                 <div class="card">
-                     <div class="box">
-                    <a href="https://allsupport.pe/" target="_blank"> <img style="background-color: white;"src="https://allsupport.pe/wp-content/uploads/2025/08/cropped-favicon-allsupport-2-180x180.png" alt="SUPPORT"></a>
-                     <div class="text">ALL SUPPORT</div>
-                     <p> Trade Marketing</p>
-                     <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                 </div>
-                 </div>
-
-                          <!-- carta de  ARKA-->
-                 <div class="card">
-                     <div class="box">
-                    <a href="https://arkaimport.com/" target="_blank"> <img style="background-color: white;"src="https://arkaimport.com/wp-content/uploads/2026/01/cropped-Favicon-arka-192x192.png" alt="ARKA"></a>
-                     <div class="text">ARKA IMPORT</div>
-                     <p>Tienda Online </p>
-                     <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                 </div>
-                 </div>
-
-                          <!-- carta de MASTERGPS-->
-                 <div class="card">
-                     <div class="box">
-                    <a href="https://tienda.masterperugps.com/" target="_blank"> <img style="background-color: white;"src="https://tienda.masterperugps.com/wp-content/uploads/2025/05/cropped-favicon-180x180.png" alt="GPS"></a>
-                     <div class="text">MASTER GPS PERÚ</div>
-                     <p>Tienda de GPS</p>
-                     <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                 </div>
-                 </div>
-
-                           <!-- aroma pura-->
-               <div class="card">
-                <div class="box">
-               <a href="https://aromapura.pe/" target="_blank"> <img src="https://aromapura.pe/wp-content/uploads/2025/11/cropped-favicon-180x180.png" alt="aromapura"></a>
-                <div class="text">AROMA PURA</div>
-                <p> Tienda de Perfume</p>
-                <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-
-
-                      <!-- carta de IGNAX-->
-               <div class="card">
-                <div class="box">
-               <a href="https://ignaxproteccion.com/" target="_blank"> <img src="https://ignaxproteccion.com/wp-content/uploads/2025/12/cropped-favi-180x180.png" alt="IGNAX"></a>
-                <div class="text">IGNAX</div>
-                <p> Catálogo EPPS</p>
-                <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-
-                          <!-- carta de  corelacion-->
-                 <div class="card">
-                     <div class="box">
-                    <a href="https://corelacionperu.com/" target="_blank"> <img style="background-color: white;"src="https://corelacionperu.com/wp-content/uploads/2026/01/cropped-favi-corelacion-180x180.png" alt="MARKETIN"></a>
-                     <div class="text">CORELACIÓN</div>
-                     <p>MARKETING</p>
-                     <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                 </div>
-                 </div>
-
-                          <!-- carta de kkservice-->
-                 <div class="card">
-                     <div class="box">
-                    <a href="https://kkservicesac.com/" target="_blank"> <img style="background-color: white;"src="https://kkservicesac.com/wp-content/uploads/2025/12/cropped-favi-180x180.png" alt="KKSERVICE"></a>
-                     <div class="text">KK SERVICE</div>
-                     <p>FERRETERIA</p>
-                     <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                 </div>
-                 </div>
-
-                          <!-- carta de  el dia del lunar -->
-                 <div class="card">
-                     <div class="box">
-                    <a href="https://diadellunar.pe/" target="_blank"> <img style="background-color: white;"src="https://diadellunar.pe/wp-content/uploads/2026/01/cropped-FAVICON-EL-DIA-DEL-LUNAR-1-192x192.png" alt="lunar"></a>
-                     <div class="text">El día del Lunar</div>
-                     <p>Cáncer de Piel</p>
-                     <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                 </div>
-                 </div>
-
-                          <!-- nova -->
-                 <div class="card">
-                     <div class="box">
-                    <a href="https://novahabitatperu.com/" target="_blank"> <img style="background-color: white;"src="https://novahabitatperu.com/wp-content/uploads/2026/01/cropped-favi-nova-habitat-1-2-192x192.png" alt="nova"></a>
-                     <div class="text">INMOBILIRIA</div>
-                     <p>Proyectos Inmobilirarios</p>
-                     <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                 </div>
-                 </div>
-
-                          <!-- carta de  barbara-->
-                 <div class="card">
-                     <div class="box">
-                    <a href="https://barbaratelier.com/" target="_blank"> <img style="background-color: white;"src="https://barbaratelier.com/wp-content/uploads/2025/12/cropped-favicon-barbara-192x192.png" alt="BARBARA"></a>
-                     <div class="text">BARBARA</div>
-                     <p>Tienda de VESRTIDOS</p>
-                     <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                 </div>
-                 </div>
-
-
-                      <!-- carta de  funeraria-->
-                 <div class="card">
-                     <div class="box">
-                    <a href="https://funerariavelasquez.com/" target="_blank"> <img style="background-color: white;"src="https://funerariavelasquez.com/wp-content/uploads/2025/10/cropped-faviconvelasques-192x192.png" alt="VELASQUEZ"></a>
-                     <div class="text">VELASQUEZ</div>
-                     <p>Funeraría</p>
-                     <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                 </div>
-                 </div>
-
-              <!-- carta de  latin food -->
-              <div class="card">
-                <div class="box">
-               <a href="https://latinfoodperu.com/" target="_blank"> <img src="https://latinfoodperu.com/wp-content/uploads/2024/10/cropped-FAVICON-png-180x180.png" alt="latin"></a>
-                <div class="text">LATIN FOOD</div>
-                <p>Chocolatería Nacional</p>
-                <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-            
-
-
-        <!-- carta de  EDCREATIVOS -->
-               <div class="card">
-                <div class="box">
-               <a href="https://edcreativos.com/" target="_blank"> <img style="background-color:white" src="https://edcreativos.com/wp-content/uploads/2024/01/cropped-EC-Favicon-180x180.png" alt="edcreativos"></a>
-                <div class="text">ED CREATIVOS</div>
-                <p> Servicios web, mail, host </p>
-                <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-
-
-                  <!-- carta de BuzzDigital -->
-                  <div class="card">
-                    <div class="box">
-                   <a href="https://www.buzzagenciadigital.com/" target="_blank"> <img style="background-color:white" src="https://www.buzzagenciadigital.com/wp-content/uploads/2023/08/cropped-favi-180x180.png" alt="buzz"></a>
-                    <div class="text">BUZZ DIGITAL</div>
-                    <p>Agencia digital</p>
-                    <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-    
-                </div>
-                </div>
-
-              <!-- carta de  Global Recycling Supplier Inc. -->
-              <div class="card">
-                <div class="box">
-               <a href="https://grslatam.com/" target="_blank"> <img style="background-color: white;" src="https://grslatam.com/wp-content/uploads/2025/03/cropped-favi-180x180.png" alt="global"></a>
-                <div class="text">Global Recycling</div>
-                <p>Exp. Residuos Reciclables</p>
-                <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-            
-           
-                               
-                    <!-- carta  d-vlant.org-->
-                
-                    <div class="card">
-                        <div class="box">
-                        <a href="https://d-vlant.org/" target="_blank"><img style="background-color:white;padding: 10px;"  src="https://d-vlant.org/wp-content/uploads/2024/09/cropped-ico-1-180x180.gif" alt="vlant"></a>
-                        <div class="text">D-VLANT.NET</div>
-                        <p>Servicios de Servidores</p>
-                        <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-                    </div>
-                    </div>
-
-
-                
-              
-
-             <!-- carta de Campoytext-->
-             <div class="card">
-                <div class="box">
-                <a href="https://campoytex.com/" target="_blank"><img src="https://campoytex.com/wp-content/uploads/2024/05/cropped-Favicon_Mesa-de-trabajo-1-180x180.png" alt="campoytext"></a>
-                <div class="text">CAMPOY TEXT</div>
-                <p>Venta & distribuidora Textil </p>
-                   <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>            
-            </div>
-            </div>
-
-             <!-- carta de  Yocusa -->
-             <div class="card">
-                <div class="box">
-               <a href="https://didacticosyocusa.com/" target="_blank"> <img style="background:white;" src="https://didacticosyocusa.com/wp-content/uploads/2025/09/cropped-favicon-yocusa-180x180.png" alt="didacticos-yocusa"></a>
-                <div class="text">DIDACTICOS YOCUSA</div>
-                <p>Tienda de juguetes</p>
-                <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-       
-    
-
-               <!-- carta de  Sopecard -->
-               <div class="card">
-                <div class="box">
-               <a href="https://sopecard.org/" target="_blank"> <img src="https://sopecard.org/wp-content/uploads/2023/12/cropped-Cubo1-2-5-180x180.png" alt="sopecard"></a>
-                <div class="text">SOPECARD</div>
-                <p>Sociedad Peruana de Cardiología</p>
-                <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-
-            
-
-              <!-- carta de Exhibideas-->
-              <div class="card">
-                <div class="box">
-                <a href="https://exhibideas.com.pe/" target="_blank"><img src="https://exhibideas.com.pe/wp-content/uploads/2024/07/cropped-favi-Icon-180x180.png" alt="Exhibideas"></a>
-                <div class="text">EXHIBIDEAS</div>
-                <p>Tienda de Muebles</p>
-                   <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-
-            
-              <!-- carta de LUIGI -->
-              <div class="card">
-                <div class="box">
-               <a href="https://luigi.pe/" target="_blank"> <img src="https://luigi.pe/wp-content/uploads/2025/09/cropped-favicon-180x180.avif" alt="TIENDA DE CARTERAS"></a>
-                <div class="text"> L U I G I</div>
-                <p>Tienda de Carteras</p>
-                <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-      
-
-
-                      <!-- carta de COMERCIALIZADORA-->
-               <div class="card">
-                <div class="box">
-               <a href="https://comercializadorakas.com/" target="_blank"> <img src="https://comercializadorakas.com/wp-content/uploads/2026/04/cropped-favion-180x180.png" alt="comercializadora kas sac"></a>
-                <div class="text">KAS S.A.C.</div>
-                <p> Catálogo Online</p>
-                <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-
-                <!-- carta de Anemec-->
-               <div class="card">
-                <div class="box">
-               <a href="https://anemecacademy.com/" target="_blank"> <img src="https://anemecacademy.com/wp-content/uploads/2024/12/cropped-favi-180x180.png" alt="anemec"></a>
-                <div class="text">ANEMEC</div>
-                <p>Academia Internacional</p>
-                <label>DEV: <a target="_blank" style="color: #ffff;" href="#" class="miEnlace"></a></label>
-            </div>
-            </div>
-
-       
- 
-                    
-
-                        
- </div>
-
-        
+        <div class="contact__row">
+          <i class="fas fa-map-marker-alt"></i>
+          <div><span class="contact__label">Dirección</span><span>Lima, Perú</span></div>
         </div>
-         </section>
-         <!-- seccion de contactos -->
-
-         <!-- contact section start -->
-    <section class="contact conte-oscuro" id="contact">
-        <div class="conteiner--ancho">
-           <div style="display:flex;justify-content: center; gap:5px;flex-direction: row;"><h2 class="contact--title text-black">Contáctame</h2></div> 
-            
-            <div class="contact--contenido">
-                <div class="column left" data-aos="zoom-in">
-                    <div class="text text-black">Descripción</div>
-                    <p class="text-black"> Disponiblidad del servicio Lunes a viernes </p>
-                    <div class="icons">
-                        <div class="row">
-                            <i class="fas fa-mobile-alt"></i>
-                            <div class="info">
-                                <div class="head text-black">Celular</div>
-                                <div class="sub-title text-black"><a class="text-black" href="tel:+51902617118" style="color: black;" >
-                                  
-                                    (51) 931 118 007</a></div>
-                            </div>
-                        </div>
-                        <div class="row">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div class="info">
-                                <div class="head text-black">Dirección</div>
-                                <div class="sub-title text-black">Lima, Perú</div>
-                            </div>
-                        </div>
-                        <div class="row">
-                            <i class="fas fa-envelope"></i>
-                            <div class="info">
-                                <div class="head text-black">Email</div>
-                                <div class="sub-title"><a class="text-black" href="mailto:firedevsoftware@gmail.com" style="color: black;" >
-                                  
-                                    firedevsoftware@gmail.com</a></div>
-                            </div>
-                        </div>
-                        <div class="redes-sociales">
-                            <!-- Íconos de redes sociales -->
-                            <a href="https://www.facebook.com/firedev.com.pe/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="fa-brands fa-facebook"
-                               aria-label="Facebook de Firedev">
-                            </a>
-                            
-                            <a href="https://www.instagram.com/firedev.pe/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="fa-brands fa-instagram"
-                               aria-label="Instagram de Firedev">
-                            </a>
-                            
-                            <a href="https://www.tiktok.com/@firedev.pe"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="fa-brands fa-tiktok"
-                               aria-label="TikTok de Firedev">
-                            </a>
-                            
-                            <a href="https://x.com/FIRENEKS1"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="fa-brands fa-x-twitter"
-                               aria-label="X (Twitter) de Firedev">
-                            </a>
-                            
-                            <a href="https://www.linkedin.com/company/firedev-solution/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="fa-brands fa-linkedin"
-                               aria-label="LinkedIn de Firedev">
-                            </a>
-                            
-                            <a href="https://www.youtube.com/@firedevsolution"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="fa-brands fa-youtube"
-                               aria-label="YouTube de Firedev">
-                            </a>
-                          </div>
-                    </div>
-                </div>
-                <div class="column right" data-aos="zoom-in">
-                    <div class="text text-black">Mensaje</div>
-                    <form action="https://formspree.io/f/mgedvrow"
-                    method="POST">
-                        <div class="fields">
-                            <div class="field name">
-                                <input class="input-black" type="text" placeholder="Nombre" required>
-                            </div>
-                            <div class="field email">
-                                <input class="input-black" type="email" placeholder="Email" name="_replyto" required>
-                            </div>
-                        </div>
-                        <div class="field">
-                            <input class="input-black" type="text" placeholder="Servicio" required>
-                        </div>
-                        <div class="field textarea">
-                            <textarea class="input-black" cols="30" rows="10" name="message" placeholder="Mensaje." required></textarea>
-                        </div>
-                        <div class="button-area">
-                            <button type="submit">Enviar mensaje</button>
-                        </div>
-                    </form>
-                </div>
-            </div>
+        <div class="contact__row">
+          <i class="fas fa-envelope"></i>
+          <div><span class="contact__label">Email</span><a href="mailto:firedevsoftware@gmail.com">firedevsoftware@gmail.com</a></div>
         </div>
-    </section>
 
-    <!-- --telefono-- -->
-  <a href="https://wa.me/+51902617118/?text=Hola%20estoy%20interesado%20en%20sus%20servicios"
-   class="btn-wsp"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Contactar por WhatsApp con Firedev">
-   
-   <i class="fa-brands fa-whatsapp icono" aria-hidden="true"></i>
+        <div class="social">
+          <a href="https://www.facebook.com/firedev.com.pe/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Firedev"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://www.instagram.com/firedev.pe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Firedev"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@firedev.pe" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Firedev"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://x.com/FIRENEKS1" target="_blank" rel="noopener noreferrer" aria-label="X de Firedev"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://www.linkedin.com/company/firedev-solution/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Firedev"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://www.youtube.com/@firedevsolution" target="_blank" rel="noopener noreferrer" aria-label="YouTube de Firedev"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
 
+      <form class="contact__form" data-reveal action="https://formspree.io/f/mgedvrow" method="POST">
+        <div class="field-row">
+          <input type="text" placeholder="Nombre" required />
+          <input type="email" name="_replyto" placeholder="Email" required />
+        </div>
+        <input type="text" placeholder="Servicio" required />
+        <textarea rows="6" name="message" placeholder="Mensaje" required></textarea>
+        <button type="submit" class="btn btn--fire">Enviar mensaje</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<a href="https://wa.me/+51902617118/?text=Hola%20estoy%20interesado%20en%20sus%20servicios" class="btn-wsp" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp con Firedev">
+  <i class="fa-brands fa-whatsapp"></i>
 </a>
-    <!-- ---footer-- -->
-    <footer>
-  <p>Copyright © 2024 ❤️ FIREDEV</p>
-    </footer>
-    
 
-    
- <!-- scrtipt animación -->
- <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
- <script>
-    AOS.init();
-  </script>
- <!-- --------------->
-<script src="script.js"></script>
-<!-- scrtipt animación  banner-->
-<style>
-   #particles-js{  width: 100%; height: 100vh;min-height: 500px; background-color: #11111100; background-image: url("/FIREDEV.gitthub.io/img/bann.jpg"); background-repeat: no-repeat; background-size: cover; background-position: 50% 50%;  } /* ---- stats.js ---- */ 
-   
-   .count-particles{ background: #000022; position: absolute; top: 48px; left: 0; width: 100%; color: #13E8E9; font-size: .8em; text-align: left; text-indent: 4px; line-height: 14px; padding-bottom: 2px; font-family: Helvetica, Arial, sans-serif; font-weight: bold; } .js-count-particles{ font-size: 1.1em; } #stats, .count-particles{   -webkit-user-select: none; /* Chrome, Safari */
-  user-select: none;  /* estándar */margin-top: 5px; margin-left: 5px; } #stats{ border-radius: 3px 3px 0 0;  } .count-particles{ border-radius: 0 0 3px 3px; z-index: -10;}
-    </style>
-  
-<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-<script>
-particlesJS("particles-js", {
-  "particles": {
-    "number": {
-      "value": 80,
-      "density": {
-        "enable": true,
-        "value_area": 800
-      }
-    },
-    "color": {
-      "value": "#ffffff"
-    },
-    "shape": {
-      "type": "circle",
-      "stroke": {
-        "width": 0,
-        "color": "#000000"
-      },
-      "polygon": {
-        "nb_sides": 5
-      }
-    },
-    "opacity": {
-      "value": 0.5,
-      "random": false
-    },
-    "size": {
-      "value": 3,
-      "random": true
-    },
-    "line_linked": {
-      "enable": true,
-      "distance": 150,
-      "color": "#ffffff",
-      "opacity": 0.4,
-      "width": 1
-    },
-    "move": {
-      "enable": true,
-      "speed": 6,
-      "direction": "none",
-      "random": false,
-      "straight": false,
-      "out_mode": "out",
-      "bounce": false
-    }
-  },
-  "interactivity": {
-    "detect_on": "canvas",
-    "events": {
-      "onhover": {
-        "enable": true,
-        "mode": "repulse"
-      },
-      "onclick": {
-        "enable": true,
-        "mode": "push"
-      },
-      "resize": true
-    },
-    "modes": {
-      "repulse": {
-        "distance": 200,
-        "duration": 0.4
-      },
-      "push": {
-        "particles_nb": 4
-      }
-    }
-  },
-  "retina_detect": true
-});
-</script>
+<footer class="footer">
+  <p>© 2026 ❤️ FIREDEV</p>
+</footer>
 
-
-
-
-<script>
-
-
-document.addEventListener('DOMContentLoaded', function() {
-  let nicolas = "Nicolas Pintado Torre";
-  let desarrolladores = document.getElementsByClassName("miEnlace");
-
-  Array.from(desarrolladores).forEach(desarrollador => {
-    desarrollador.textContent = nicolas;
-    desarrollador.setAttribute("href", "https://www.linkedin.com/in/nicolas-marcelo-pintado-torre-54556b237/");
-  });
-});
-</script>
-
-
-
+<script src="js/portfolio-data.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
