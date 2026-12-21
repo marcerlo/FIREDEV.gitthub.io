@@ -2,40 +2,21 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
-<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-<!-- Preconexiones -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-
-<!-- Tipografías -->
-<link rel="preload" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" as="style" onload="this.rel='stylesheet'" />
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" /></noscript>
-
-<!-- Ícono -->
-<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" as="style" onload="this.rel='stylesheet'" />
-<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" /></noscript>
-
-<link rel="stylesheet" href="css/estilos.css" />
-
-<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/marcerlo/Recursos-de-Imagenes@main/assets-portafolio-firedev/favi.webp" />
-
+<title>FIREDEV — Nicolas Pintado, desarrollador web</title>
+<meta name="claude:search" content="Portafolio comercial oscuro de un desarrollador web freelance: páginas web, tiendas virtuales, aulas virtuales y sistemas a medida con precios. Botones de vidrio líquido, carrusel de proyectos con lente de cristal en WebGL, formulario de contacto. Estilo agencia, negro y azul." />
+<meta name="description" content="Nicolas Pintado (FIREDEV), desarrollador web freelance en Lima: páginas web, tiendas virtuales, aulas virtuales y sistemas a medida." />
 <meta name="author" content="Nicolas Pintado" />
-<meta name="description" content="Firedev, fundada en 2020, es un emprendimiento tecnológico que desarrolla soluciones digitales para empresas y educación." />
 <meta name="robots" content="index, follow" />
 <meta name="google-site-verification" content="J43H4pxzNSL0Cq3k5XNvZCjZVFyzoagoElYc6fJmvvs" />
+<meta name="theme-color" content="#050507" />
 
-<title>FIREDEV — Diseño y Desarrollo Web</title>
-
-<!-- Evita parpadeo de tema al cargar -->
-<script>
-  (function () {
-    var saved = localStorage.getItem("firedev-theme");
-    if (saved === "light") document.documentElement.setAttribute("data-theme", "light");
-  })();
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+<link rel="stylesheet" href="css/estilos.css" />
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/marcerlo/Recursos-de-Imagenes@main/assets-portafolio-firedev/favi.webp" />
 
 <!-- Microsoft Clarity -->
 <script>
@@ -45,7 +26,6 @@ t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
 y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 })(window, document, "clarity", "script", "p35kjnzjpq");
 </script>
-
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VXXQWTCJ0P"></script>
 <script>
@@ -58,204 +38,260 @@ gtag('config', 'G-VXXQWTCJ0P');
 
 <body>
 
-<div class="grain"></div>
-<button class="scroll-up-btn" aria-label="Subir al inicio"><i class="fas fa-arrow-up"></i></button>
+<!-- Filtro SVG del vidrio líquido (refracción de los botones) -->
+<svg class="sr-defs" aria-hidden="true" focusable="false">
+  <filter id="lg-refract" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.004 0.009" numOctaves="1" seed="3" result="n" />
+    <feGaussianBlur in="n" stdDeviation="3" result="nb" />
+    <feDisplacementMap in="SourceGraphic" in2="nb" scale="16" xChannelSelector="R" yChannelSelector="G" />
+  </filter>
+</svg>
 
-<!-- ===== NAV ===== -->
-<header class="navbar">
-  <div class="wrap navbar__inner">
-    <a href="#top" class="logo">FIRE<span>DEV</span><i class="logo__dot"></i></a>
+<div class="cursor" aria-hidden="true"></div>
 
-    <nav class="menu" id="menu">
-      <a href="#about" class="menu__link" data-num="01">Nosotros</a>
-      <a href="#servicios" class="menu__link" data-num="02">Servicios</a>
-      <a href="#skill" class="menu__link" data-num="03">Habilidades</a>
-      <a href="#proyecto" class="menu__link" data-num="04">Portafolio</a>
-      <a href="#contact" class="menu__link" data-num="05">Contacto</a>
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <div class="nav__pill lg-surface">
+    <a href="#inicio" class="logo" aria-label="FIREDEV, inicio">FIRE<span>DEV</span></a>
+    <nav class="nav__links" id="menu" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#precios">Precios</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#contacto">Contacto</a>
     </nav>
-
-    <div class="navbar__actions">
-      <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
-        <i class="fas fa-moon"></i>
-      </button>
-      <button id="menu-btn" class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <a href="#contacto" class="lg lg--blue lg--sm nav__cta">Cotizar</a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
   </div>
 </header>
 
-<!-- ===== HERO ===== -->
-<section class="home" id="top">
-  <div class="home__glow home__glow--a"></div>
-  <div class="home__glow home__glow--b"></div>
+<main>
 
-  <div class="wrap home__inner">
-    <div class="home__grid">
-      <div class="home__content">
-        <p class="home__eyebrow" data-reveal>&lt; hola, mi nombre es /&gt;</p>
-        <h1 class="home__name" data-reveal>Nicolas Pintado</h1>
-        <p class="home__role" data-reveal>Y también soy <span class="typing" id="typed-roles"></span><span class="cursor">_</span></p>
-        <div class="home__cta" data-reveal>
-          <a href="https://wa.me/+51902617118/?text=Hola%20estoy%20interesado%20en%20sus%20servicios" target="_blank" rel="noopener noreferrer" class="btn btn--fire">Conversemos por WhatsApp</a>
-          <a href="#proyecto" class="btn btn--ghost">Ver portafolio</a>
-        </div>
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio">
+  <canvas class="hero__pulse" id="pulse" aria-hidden="true"></canvas>
+  <div class="hero__glow" aria-hidden="true"></div>
+
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="hero__kicker" data-rise><i class="dot"></i> Nicolas Pintado · Desarrollador web freelance en Lima</p>
+      <h1 class="hero__title" data-rise>
+        <span class="line">Webs que</span>
+        <span class="line"><span class="grad">trabajan</span> por</span>
+        <span class="line">tu negocio.</span>
+      </h1>
+      <p class="hero__lead" data-rise>Diseño y programo páginas web, tiendas virtuales, aulas virtuales y sistemas a medida. Tú me cuentas la idea; yo la publico lista para vender.</p>
+      <div class="hero__cta" data-rise>
+        <a class="lg lg--blue" href="https://wa.me/51902617118?text=Hola%20Nicolas%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Cotiza por WhatsApp</a>
+        <a class="lg" href="#trabajos">Ver trabajos <i class="fa-solid fa-arrow-down"></i></a>
       </div>
+      <p class="hero__now" data-rise>Ahora mismo construyendo: <span id="typed" class="typed"></span><span class="caret">|</span></p>
+    </div>
 
-      <div class="home__terminal" data-reveal>
-        <div class="term__bar"><span></span><span></span><span></span><em>firedev.js</em></div>
-        <div class="term__body">
-          <p><span class="tok-key">const</span> <span class="tok-var">dev</span> = {</p>
-          <p>&nbsp;&nbsp;nombre: <span class="tok-str">"Nicolas Pintado"</span>,</p>
-          <p>&nbsp;&nbsp;empresa: <span class="tok-str">"FIREDEV"</span>,</p>
-          <p>&nbsp;&nbsp;stack: [<span class="tok-str">"HTML"</span>, <span class="tok-str">"CSS"</span>, <span class="tok-str">"JS"</span>],</p>
-          <p>&nbsp;&nbsp;disponible: <span class="tok-bool">true</span></p>
-          <p>};</p>
+    <div class="hero__visual" data-rise>
+      <figure class="portrait">
+        <img src="assets/img/nicolas.webp" alt="Nicolas Pintado, desarrollador web de FIREDEV, en su escritorio" width="900" height="935" />
+        <figcaption class="portrait__tag lg-surface"><i class="dot"></i> Disponible para proyectos</figcaption>
+      </figure>
+      <ul class="chips" id="chips" aria-hidden="true"></ul>
+    </div>
+  </div>
+
+  <div class="wrap stats">
+    <div class="stat lg-surface"><b data-count="24">0</b><span>+ webs publicadas para clientes en Perú</span></div>
+    <div class="stat lg-surface"><b data-count="2020" data-plain>2020</b><span>trabajando como freelance</span></div>
+    <div class="stat lg-surface"><b>4</b><span>servicios: web, tienda, aula y sistemas</span></div>
+  </div>
+
+  <div class="marquee" aria-label="Algunos clientes">
+    <div class="marquee__track" data-marquee>
+      <div class="mq"><span>Luigi</span><span>Bobbalab</span><span>Amorshitos</span><span>ExcelData</span><span>ALC Corp</span><span>El Pez Gordo</span><span>Didácticos Yocusa</span><span>ED Creativos</span><span>Sopecard</span><span>Nova Habitat</span><span>Arka Import</span><span>Latin Food</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICIOS ===================== -->
+<section class="sec" id="servicios">
+  <div class="wrap">
+    <header class="sec__head" data-rise>
+      <p class="sec__kicker">Servicios</p>
+      <h2 class="sec__title">Cuatro cosas, <span class="dim">bien hechas.</span></h2>
+    </header>
+
+    <div class="serv">
+      <div class="serv__list" id="serv-list" role="list"></div>
+
+      <div class="serv__preview" aria-hidden="true">
+        <div class="browser">
+          <div class="browser__bar"><i></i><i></i><i></i><span id="serv-url">luigi.pe</span></div>
+          <div class="browser__screen" id="serv-screen"></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== ABOUT ===== -->
-<section class="section" id="about">
+<!-- ===================== PRECIOS ===================== -->
+<section class="sec" id="precios">
   <div class="wrap">
-    <p class="section__num">01 // nosotros</p>
-    <h2 class="section__title">FIREDEV <em>Solution</em></h2>
-
-    <div class="about__grid">
-      <div class="about__media" data-reveal>
-        <img src="https://cdn.jsdelivr.net/gh/marcerlo/Recursos-de-Imagenes@main/assets-portafolio-firedev/nicolas.avif" alt="Nicolas Pintado, fundador de FIREDEV" />
+    <header class="sec__head sec__head--row" data-rise>
+      <div>
+        <p class="sec__kicker">Precios</p>
+        <h2 class="sec__title">Precios claros, <span class="dim">sin sustos.</span></h2>
       </div>
-      <div class="about__text" data-reveal>
-        <p class="about__lead">Servicios en <span class="typing" id="typed-services"></span></p>
-        <p>FIREDEV Solution es un emprendimiento tecnológico enfocado en el desarrollo de soluciones digitales para necesidades empresariales y educativas. Fundada en 2020, la empresa ha crecido de forma constante, ganando experiencia y la confianza de sus clientes.</p>
-        <a href="https://wa.me/51902617118" target="_blank" rel="noopener noreferrer" class="btn btn--fire">Contáctanos ahora</a>
+      <div class="toggle" role="group" aria-label="Modalidad de pago">
+        <button class="toggle__opt is-on" data-mode="unico" aria-pressed="true">Pago único</button>
+        <button class="toggle__opt" data-mode="soporte" aria-pressed="false">Con soporte mensual</button>
+        <i class="toggle__knob lg-surface" aria-hidden="true"></i>
+      </div>
+    </header>
+
+    <div class="prices" id="prices"></div>
+    <p class="prices__note">Precios referenciales en soles. No incluyen hosting ni dominio; cada proyecto se cotiza según su alcance.</p>
+  </div>
+</section>
+
+<!-- ===================== TRABAJOS (carrusel con lente) ===================== -->
+<section class="sec sec--work" id="trabajos">
+  <div class="wrap">
+    <header class="sec__head" data-rise>
+      <p class="sec__kicker">Trabajos</p>
+      <h2 class="sec__title">Webs publicadas <span class="dim">y vendiendo.</span></h2>
+    </header>
+  </div>
+
+  <div class="lens" id="lens">
+    <canvas class="lens__canvas" tabindex="0" aria-label="Carrusel de proyectos. Usa las flechas izquierda y derecha para recorrerlo y Enter para abrir el sitio."></canvas>
+    <div class="lens__fallback" id="lens-fallback"></div>
+  </div>
+
+  <div class="lens__foot">
+    <p class="lens__hint">Desliza o arrastra para explorar</p>
+    <a class="lens__now" id="lens-now" href="https://luigi.pe/" target="_blank" rel="noopener noreferrer"><b>Luigi</b><span>Tienda virtual de carteras</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+  </div>
+</section>
+
+<!-- ===================== PROCESO ===================== -->
+<section class="sec proc" id="proceso">
+  <div class="proc__word" aria-hidden="true"><span id="proc-fill">PROCESO</span></div>
+  <div class="wrap">
+    <header class="sec__head" data-rise>
+      <p class="sec__kicker">Cómo trabajo</p>
+      <h2 class="sec__title">De la idea a la web <span class="dim">en cuatro pasos.</span></h2>
+    </header>
+    <ol class="steps">
+      <li class="step lg-surface" data-rise><span class="step__ic"><i class="fa-regular fa-comments"></i></span><h3>Conversamos</h3><p>Me cuentas tu negocio, qué vendes y a quién. Definimos alcance, precio y fechas.</p></li>
+      <li class="step lg-surface" data-rise><span class="step__ic"><i class="fa-solid fa-pen-ruler"></i></span><h3>Diseño</h3><p>Preparo la propuesta visual con tus colores y tu marca, y la ajustamos juntos.</p></li>
+      <li class="step lg-surface" data-rise><span class="step__ic"><i class="fa-solid fa-code"></i></span><h3>Desarrollo</h3><p>Programo, cargo contenido y productos, y lo pruebo en celular y computadora.</p></li>
+      <li class="step lg-surface" data-rise><span class="step__ic"><i class="fa-solid fa-rocket"></i></span><h3>Publicación</h3><p>Lo subo a tu dominio, conecto analítica y te enseño a administrarlo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== SOBRE MÍ ===================== -->
+<section class="sec about" id="sobre-mi">
+  <div class="wrap about__grid">
+    <div class="about__text" data-rise>
+      <p class="sec__kicker">Sobre mí</p>
+      <h2 class="sec__title">No soy una agencia. <span class="dim">Soy yo, y respondo yo.</span></h2>
+      <p>FIREDEV es mi marca personal como diseñador y desarrollador web. Desde 2020 creo páginas web, tiendas virtuales, aulas virtuales y sistemas a medida para emprendimientos y empresas peruanas, y actualmente también laboro como diseñador y desarrollador web en <a class="link" href="https://exceldata.pe/" target="_blank" rel="noopener noreferrer">ExcelData</a>, empresa de soluciones digitales.</p>
+      <p>Trabajo con WordPress y WooCommerce para webs y tiendas, PHP y Laravel para sistemas, y JavaScript, React y Redux para interfaces. Uso Claude IA para acelerar el desarrollo sin perder calidad. Hablas directo con quien programa tu proyecto, sin intermediarios.</p>
+      <ul class="about__tags">
+        <li>WordPress</li><li>WooCommerce</li><li>Elementor</li><li>PHP</li><li>Laravel</li><li>JavaScript</li><li>React</li><li>Redux</li><li>MySQL</li><li>Claude IA</li><li>Figma</li><li>GitHub</li>
+      </ul>
+    </div>
+    <div class="about__card lg-surface" data-rise>
+      <img src="assets/img/nicolas.webp" alt="" width="900" height="935" loading="lazy" />
+      <div>
+        <b>Nicolas Pintado</b>
+        <span>Diseñador y desarrollador web · Lima, Perú</span>
+        <span class="about__job"><i class="fa-solid fa-briefcase"></i> Actualmente en ExcelData</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== SERVICIOS ===== -->
-<section class="section section--alt" id="servicios">
-  <div class="wrap">
-    <p class="section__num">02 // servicios</p>
-    <h2 class="section__title">Lo que <em>hago</em></h2>
+<!-- ===================== CONTACTO ===================== -->
+<section class="sec contact" id="contacto">
+  <div class="ribbons" aria-hidden="true">
+    <div class="ribbon ribbon--a"><div class="ribbon__track" data-marquee><div class="mq"><span>Página web</span><span>Tienda virtual</span><span>Aula virtual</span><span>Sistemas a medida</span></div></div></div>
+    <div class="ribbon ribbon--b"><div class="ribbon__track" data-marquee><div class="mq"><span>WordPress</span><span>WooCommerce</span><span>PHP</span><span>Laravel</span><span>JavaScript</span><span>React</span></div></div></div>
+  </div>
 
-    <div class="serv__grid">
-      <article class="serv__card" data-reveal>
-        <span class="serv__tag">// 01</span>
-        <i class="fas fa-paint-brush"></i>
-        <h3>Diseño web</h3>
-        <p>Sitios dinámicos trabajados con WordPress, plantillas propias o un framework web a medida.</p>
-      </article>
-      <article class="serv__card" data-reveal>
-        <span class="serv__tag">// 02</span>
-        <i class="fas fa-chart-line"></i>
-        <h3>Publicidad</h3>
-        <p>Tu web como vitrina: información clara de tu emprendimiento para todo el público que te visita.</p>
-      </article>
-      <article class="serv__card" data-reveal>
-        <span class="serv__tag">// 03</span>
-        <i class="fas fa-code"></i>
-        <h3>Desarrollo web</h3>
-        <p>Lógica de programación en JavaScript junto con React y algo de realidad aumentada.</p>
-      </article>
+  <div class="wrap contact__grid">
+    <div class="contact__info" data-rise>
+      <p class="sec__kicker">Contacto</p>
+      <h2 class="sec__title">Cuéntame tu <span class="grad">proyecto.</span></h2>
+      <p class="contact__lead">Respondo de lunes a viernes. Si es urgente, escríbeme directo por WhatsApp.</p>
+      <ul class="contact__rows">
+        <li><i class="fa-brands fa-whatsapp"></i><div><span>WhatsApp</span><a href="https://wa.me/51902617118" target="_blank" rel="noopener noreferrer">+51 902 617 118</a></div></li>
+        <li><i class="fa-regular fa-envelope"></i><div><span>Email</span><a href="mailto:firedevsoftware@gmail.com">firedevsoftware@gmail.com</a></div></li>
+        <li><i class="fa-solid fa-location-dot"></i><div><span>Ubicación</span><b>Lima, Perú · trabajo remoto</b></div></li>
+      </ul>
+    </div>
+
+    <form class="form lg-surface" id="form" action="https://formspree.io/f/mgedvrow" method="POST" novalidate data-rise>
+      <p class="form__badge"><i class="dot"></i> Hablas directo conmigo, sin intermediarios</p>
+      <h3>Pide tu cotización</h3>
+      <div class="form__row">
+        <label>Nombre<input id="f-nombre" name="nombre" type="text" autocomplete="name" required placeholder="Tu nombre" /></label>
+        <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required placeholder="tu@correo.com" /></label>
+      </div>
+      <div class="form__row">
+        <label>WhatsApp<input id="f-tel" name="whatsapp" type="tel" autocomplete="tel" placeholder="+51 9…" /></label>
+        <label>Servicio
+          <select id="f-servicio" name="servicio" required>
+            <option value="">Elige uno</option>
+            <option>Página web</option><option>Tienda virtual</option><option>Aula virtual</option><option>Sistema a medida</option><option>Otro</option>
+          </select>
+        </label>
+      </div>
+      <label>Presupuesto aproximado
+        <select id="f-presupuesto" name="presupuesto">
+          <option value="">Prefiero conversarlo</option>
+          <option>Menos de S/ 600</option><option>S/ 600 – 1,200</option><option>S/ 1,200 – 3,000</option><option>Más de S/ 3,000</option>
+        </select>
+      </label>
+      <label>Mensaje<textarea id="f-mensaje" name="message" rows="4" required placeholder="¿Qué necesitas? ¿Tienes una web de referencia?"></textarea></label>
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" />
+      <button type="submit" class="lg lg--blue lg--block">Enviar mensaje <i class="fa-solid fa-paper-plane"></i></button>
+      <p class="form__status" id="form-status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div>
+      <p class="foot__lead">¿Listo para tener tu web?</p>
+      <a class="lg lg--blue" href="https://wa.me/51902617118?text=Hola%20Nicolas%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Escríbeme</a>
+    </div>
+    <nav class="foot__col" aria-label="Secciones">
+      <span>Secciones</span>
+      <a href="#servicios">Servicios</a><a href="#precios">Precios</a><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a>
+    </nav>
+    <div class="foot__col">
+      <span>Redes</span>
+      <div class="social">
+        <a class="lg lg--icon" href="https://www.facebook.com/firedev.com.pe/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a class="lg lg--icon" href="https://www.instagram.com/firedev.pe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a class="lg lg--icon" href="https://www.tiktok.com/@firedev.pe" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a class="lg lg--icon" href="https://www.linkedin.com/company/firedev-solution/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a class="lg lg--icon" href="https://www.youtube.com/@firedevsolution" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a class="lg lg--icon" href="https://x.com/FIRENEKS1" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
     </div>
   </div>
-</section>
-
-<!-- ===== HABILIDADES ===== -->
-<section class="section" id="skill">
-  <div class="wrap">
-    <p class="section__num">03 // habilidades</p>
-    <h2 class="section__title">Mis <em>habilidades</em></h2>
-
-    <div class="skill__grid">
-      <div class="skill__text" data-reveal>
-        <p>Cuento con conocimientos en Microsoft Office, bases de datos MySQL, HTML5, Figma, GitHub, Eco 3D, JavaScript, React y WordPress (plugins / Elementor).</p>
-        <p>Actualmente laboro como diseñador y desarrollador web en las empresas ExcelData y ED Creativos.</p>
-      </div>
-
-      <div class="skill__bars" data-reveal>
-        <div class="bar"><div class="bar__top"><span>HTML</span><span>100%</span></div><div class="bar__track"><div class="bar__fill" style="--val:100%"></div></div></div>
-        <div class="bar"><div class="bar__top"><span>CSS</span><span>100%</span></div><div class="bar__track"><div class="bar__fill" style="--val:100%"></div></div></div>
-        <div class="bar"><div class="bar__top"><span>WordPress</span><span>100%</span></div><div class="bar__track"><div class="bar__fill" style="--val:100%"></div></div></div>
-        <div class="bar"><div class="bar__top"><span>JavaScript</span><span>100%</span></div><div class="bar__track"><div class="bar__fill" style="--val:100%"></div></div></div>
-        <div class="bar"><div class="bar__top"><span>MySQL</span><span>100%</span></div><div class="bar__track"><div class="bar__fill" style="--val:100%"></div></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== PORTAFOLIO ===== -->
-<section class="section section--alt" id="proyecto">
-  <div class="wrap">
-    <p class="section__num">04 // portafolio</p>
-    <h2 class="section__title">Nuestro <em>portafolio</em></h2>
-    <p class="section__sub">Pasa el cursor sobre cada proyecto para ver el sitio publicado.</p>
-
-    <div class="port__grid" id="port-grid"></div>
-
-    <button id="port-more" class="btn btn--ghost port__more">Ver más proyectos</button>
-  </div>
-</section>
-
-<!-- ===== CONTACTO ===== -->
-<section class="section" id="contact">
-  <div class="wrap">
-    <p class="section__num">05 // contacto</p>
-    <h2 class="section__title">Contácta<em>me</em></h2>
-
-    <div class="contact__grid">
-      <div class="contact__info" data-reveal>
-        <p class="contact__lead">Disponibilidad del servicio de lunes a viernes.</p>
-
-        <div class="contact__row">
-          <i class="fas fa-mobile-alt"></i>
-          <div><span class="contact__label">Celular</span><a href="tel:+51902617118">(51) 902 617 118</a></div>
-        </div>
-        <div class="contact__row">
-          <i class="fas fa-map-marker-alt"></i>
-          <div><span class="contact__label">Dirección</span><span>Lima, Perú</span></div>
-        </div>
-        <div class="contact__row">
-          <i class="fas fa-envelope"></i>
-          <div><span class="contact__label">Email</span><a href="mailto:firedevsoftware@gmail.com">firedevsoftware@gmail.com</a></div>
-        </div>
-
-        <div class="social">
-          <a href="https://www.facebook.com/firedev.com.pe/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Firedev"><i class="fa-brands fa-facebook"></i></a>
-          <a href="https://www.instagram.com/firedev.pe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Firedev"><i class="fa-brands fa-instagram"></i></a>
-          <a href="https://www.tiktok.com/@firedev.pe" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Firedev"><i class="fa-brands fa-tiktok"></i></a>
-          <a href="https://x.com/FIRENEKS1" target="_blank" rel="noopener noreferrer" aria-label="X de Firedev"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.linkedin.com/company/firedev-solution/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Firedev"><i class="fa-brands fa-linkedin"></i></a>
-          <a href="https://www.youtube.com/@firedevsolution" target="_blank" rel="noopener noreferrer" aria-label="YouTube de Firedev"><i class="fa-brands fa-youtube"></i></a>
-        </div>
-      </div>
-
-      <form class="contact__form" data-reveal action="https://formspree.io/f/mgedvrow" method="POST">
-        <div class="field-row">
-          <input type="text" placeholder="Nombre" required />
-          <input type="email" name="_replyto" placeholder="Email" required />
-        </div>
-        <input type="text" placeholder="Servicio" required />
-        <textarea rows="6" name="message" placeholder="Mensaje" required></textarea>
-        <button type="submit" class="btn btn--fire">Enviar mensaje</button>
-      </form>
-    </div>
-  </div>
-</section>
-
-<a href="https://wa.me/+51902617118/?text=Hola%20estoy%20interesado%20en%20sus%20servicios" class="btn-wsp" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp con Firedev">
-  <i class="fa-brands fa-whatsapp"></i>
-</a>
-
-<footer class="footer">
-  <p>© 2026 ❤️ FIREDEV</p>
+  <p class="foot__word" aria-hidden="true">FIREDEV</p>
+  <p class="foot__copy">© <span id="year">2026</span> Nicolas Pintado · FIREDEV. Hecho a mano en Lima.</p>
 </footer>
 
+<a class="lg lg--icon lg--blue wsp" href="https://wa.me/51902617118?text=Hola%20Nicolas%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
 <script src="js/portfolio-data.js"></script>
-<script src="js/main.js"></script>
+<script type="module" src="js/main.js"></script>
 </body>
 </html>
