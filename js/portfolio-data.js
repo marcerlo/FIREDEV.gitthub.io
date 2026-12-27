@@ -22,5 +22,6 @@ window.PORTAFOLIO = [
   { nombre: "ILIEV",             categoria: "Web y aula virtual de capacitación vial", url: "https://ilievlima.org/", portada: "assets/portfolio/iliev.webp" },
   { nombre: "Oscar Cavero",      categoria: "Web inmobiliaria",                 url: "https://oscarcavero.com/",      portada: "assets/portfolio/oscarcavero.webp" },
   { nombre: "Grupo JSM",         categoria: "Alquiler de grupos electrógenos",  url: "https://gruposelectrogenosjsm.com/", portada: "assets/portfolio/jsm.webp" },
-  { nombre: "Funeraria Velásquez", categoria: "Web de servicios funerarios",    url: "https://funerariavelasquez.com.pe/", portada: "assets/portfolio/velasquez.webp" }
+  { nombre: "Funeraria Velásquez", categoria: "Web de servicios funerarios",    url: "https://funerariavelasquez.com.pe/", portada: "assets/portfolio/velasquez.webp" },
+  { nombre: "One Company",       categoria: "Web corporativa multilingüe",      url: "https://onecompany.pe/",        portada: "assets/portfolio/onecompany.webp" }
 ];
