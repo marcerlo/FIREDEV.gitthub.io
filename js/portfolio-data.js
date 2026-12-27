@@ -19,5 +19,8 @@ window.PORTAFOLIO = [
   { nombre: "Green SAC",         categoria: "Tienda de herramientas y EPP",     url: "https://greensac.com.pe/",      portada: "assets/portfolio/greensac.webp" },
   { nombre: "CampoyTex",         categoria: "Catálogo de telas",                url: "https://campoytex.com/catalogo/", portada: "assets/portfolio/campoytex.webp" },
   { nombre: "MEDISA",            categoria: "Web de enfermería a domicilio",    url: "https://enfermerasenlima.com/", portada: "assets/portfolio/enfermeras.webp" },
-  { nombre: "ILIEV",             categoria: "Web y aula virtual de capacitación vial", url: "https://ilievlima.org/", portada: "assets/portfolio/iliev.webp" }
+  { nombre: "ILIEV",             categoria: "Web y aula virtual de capacitación vial", url: "https://ilievlima.org/", portada: "assets/portfolio/iliev.webp" },
+  { nombre: "Oscar Cavero",      categoria: "Web inmobiliaria",                 url: "https://oscarcavero.com/",      portada: "assets/portfolio/oscarcavero.webp" },
+  { nombre: "Grupo JSM",         categoria: "Alquiler de grupos electrógenos",  url: "https://gruposelectrogenosjsm.com/", portada: "assets/portfolio/jsm.webp" },
+  { nombre: "Funeraria Velásquez", categoria: "Web de servicios funerarios",    url: "https://funerariavelasquez.com.pe/", portada: "assets/portfolio/velasquez.webp" }
 ];

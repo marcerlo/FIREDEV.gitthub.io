@@ -267,13 +267,13 @@ list.addEventListener("click", e => { const b = e.target.closest(".serv__btn"); 
 /* ---------- precios ---------- */
 const PRECIOS = [
   { name: "Página web", icon: "fa-solid fa-display", desc: "Para presentar tu negocio y captar clientes.", price: "599",
-    inc: ["Hasta 6 secciones", "Diseño a medida y responsive", "Formulario y botón de WhatsApp", "SEO básico y Google Analytics"] },
+    inc: ["Hasta 6 secciones", "Diseño a medida y responsive", "Formulario y botón de WhatsApp", "SEO básico y Google Analytics", "Hosting y dominio .com incluidos", "5 correos corporativos (webmail)"] },
   { name: "Tienda virtual", icon: "fa-solid fa-bag-shopping", desc: "Para vender online las 24 horas.", price: "799", hl: true,
-    inc: ["WooCommerce con carrito", "Carga inicial de productos", "Pagos en línea o por WhatsApp", "Capacitación para administrarla"] },
+    inc: ["WooCommerce con carrito", "Carga inicial de productos", "Pagos en línea o por WhatsApp", "Capacitación para administrarla", "Hosting y dominio .com incluidos", "5 correos corporativos (webmail)"] },
   { name: "Aula virtual", icon: "fa-solid fa-graduation-cap", desc: "Para vender cursos y enseñar en línea.", price: "1,200",
-    inc: ["Cursos, módulos y lecciones", "Registro y acceso de alumnos", "Cobro por curso o membresía", "Certificados descargables"] },
+    inc: ["Cursos, módulos y lecciones", "Registro y acceso de alumnos", "Cobro por curso o membresía", "Certificados descargables", "Hosting y dominio .com incluidos", "5 correos corporativos (webmail)"] },
   { name: "Sistema a medida", icon: "fa-solid fa-gears", desc: "Para ordenar y automatizar tu operación.", price: null,
-    inc: ["Análisis de tu proceso", "Panel administrativo", "Reportes y usuarios con roles", "Integraciones con tus herramientas"] }
+    inc: ["Análisis de tu proceso", "Panel administrativo", "Reportes y usuarios con roles", "Integraciones con tus herramientas", "Hosting y dominio .com incluidos", "5 correos corporativos (webmail)"] }
 ];
 const SOPORTE = "150";
 let modo = "unico";
