@@ -14,5 +14,9 @@ window.PORTAFOLIO = [
   { nombre: "ExcelData",         categoria: "Web corporativa de soluciones TI", url: "https://exceldata.pe/",         portada: "assets/portfolio/exceldata.webp" },
   { nombre: "ALC Corp",          categoria: "Catálogo de tecnología",           url: "https://alccorp.com.pe/",       portada: "assets/portfolio/alccorp.webp" },
   { nombre: "El Pez Gordo",      categoria: "Web de agencia de brand support",  url: "https://elpezgordo.com.pe/",    portada: "assets/portfolio/elpezgordo.webp" },
-  { nombre: "Didácticos Yocusa", categoria: "Tienda de juguetes didácticos",    url: "https://didacticosyocusa.com/", portada: "assets/portfolio/yocusa.webp" }
+  { nombre: "Didácticos Yocusa", categoria: "Tienda de juguetes didácticos",    url: "https://didacticosyocusa.com/", portada: "assets/portfolio/yocusa.webp" },
+  { nombre: "Inversiones LMES",  categoria: "Tienda de equipos, herramientas y EPP", url: "https://inversioneslmes.com/", portada: "assets/portfolio/lmes.webp" },
+  { nombre: "Green SAC",         categoria: "Tienda de herramientas y EPP",     url: "https://greensac.com.pe/",      portada: "assets/portfolio/greensac.webp" },
+  { nombre: "CampoyTex",         categoria: "Catálogo de telas",                url: "https://campoytex.com/catalogo/", portada: "assets/portfolio/campoytex.webp" },
+  { nombre: "MEDISA",            categoria: "Web de enfermería a domicilio",    url: "https://enfermerasenlima.com/", portada: "assets/portfolio/enfermeras.webp" }
 ];
