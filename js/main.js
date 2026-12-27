@@ -235,32 +235,16 @@ const SERVICIOS = [
   { icon: "fa-solid fa-display", name: "Página web", url: "elpezgordo.com.pe", shot: "assets/portfolio/elpezgordo.webp",
     desc: "Web corporativa o landing para presentar tu negocio, captar clientes y aparecer en Google.",
     tags: ["Diseño a medida", "Responsive", "Formulario y WhatsApp", "SEO básico"] },
-  { icon: "fa-solid fa-bag-shopping", name: "Tienda virtual", url: "luigi.pe", shot: "assets/portfolio/luigi.webp",
+  { icon: "fa-solid fa-bag-shopping", name: "Tienda virtual", url: "didacticosyocusa.com", shot: "assets/portfolio/yocusa.webp",
     desc: "Catálogo con carrito, pagos en línea o pedidos por WhatsApp, inventario y un panel fácil de administrar.",
     tags: ["WooCommerce", "Pasarela de pago", "Inventario", "Cupones"] },
-  { icon: "fa-solid fa-graduation-cap", name: "Aula virtual", url: "tu-academia.pe", mock: "aula",
+  { icon: "fa-solid fa-graduation-cap", name: "Aula virtual", url: "ilievlima.org", shot: "assets/portfolio/iliev.webp",
     desc: "Plataforma de cursos con lecciones en video, registro de alumnos, acceso por pago y certificados.",
     tags: ["Cursos y módulos", "Alumnos", "Pagos y accesos", "Certificados"] },
-  { icon: "fa-solid fa-gears", name: "Sistemas a medida", url: "panel.tuempresa.pe", mock: "sistema",
-    desc: "Software web hecho para tu proceso: paneles, reportes, usuarios con permisos e integraciones.",
-    tags: ["Panel administrativo", "Reportes", "Usuarios y roles", "Integraciones"] }
+  { icon: "fa-solid fa-gears", name: "Sistemas a medida", url: "exhibideas.com.pe/cotizacion", shot: "assets/portfolio/exhibideas.webp",
+    desc: "Software web hecho para tu proceso: cotizadores, paneles, reportes, usuarios con permisos e integraciones.",
+    tags: ["Cotizadores en línea", "Panel administrativo", "Reportes", "Usuarios y roles"] }
 ];
-const MOCKS = {
-  aula: `<div class="mock-aula"><div class="mock-aula__video"></div><ul>
-    <li class="done"><i class="fa-solid fa-circle-check"></i> Bienvenida</li>
-    <li class="done"><i class="fa-solid fa-circle-check"></i> Módulo 1 · Fundamentos</li>
-    <li><i class="fa-solid fa-circle-play"></i> Módulo 2 · Práctica</li>
-    <li><i class="fa-regular fa-circle"></i> Evaluación final</li>
-    <li><i class="fa-solid fa-award"></i> Certificado</li></ul>
-    <div class="mock-aula__bar"><span>Avance del curso</span><b>38%</b></div></div>`,
-  sistema: `<div class="mock-aula" style="grid-template-columns:repeat(3,1fr);align-content:start">
-    <div class="mock-aula__bar" style="grid-column:auto;display:block"><span>Ventas del mes</span><br><b style="font-size:20px">S/ 48,210</b></div>
-    <div class="mock-aula__bar" style="grid-column:auto;display:block"><span>Pedidos</span><br><b style="font-size:20px">312</b></div>
-    <div class="mock-aula__bar" style="grid-column:auto;display:block"><span>Stock bajo</span><br><b style="font-size:20px">7</b></div>
-    <div style="grid-column:1/-1;display:flex;align-items:flex-end;gap:8px;height:150px;padding:14px;border-radius:12px;background:rgba(255,255,255,.03)">
-      ${[42, 58, 50, 72, 64, 88, 76, 94, 70, 82, 98, 86].map(h => `<i style="flex:1;height:${h}%;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,#38bdf8,#3b5bfd)"></i>`).join("")}
-    </div></div>`
-};
 const list = $("#serv-list"), screen = $("#serv-screen"), urlEl = $("#serv-url");
 list.innerHTML = SERVICIOS.map((s, i) => `
   <div class="serv__item${i === 0 ? " open" : ""}" role="listitem">
@@ -269,9 +253,7 @@ list.innerHTML = SERVICIOS.map((s, i) => `
     </button>
     <div class="serv__body" id="serv-b${i}"><div class="serv__inner"><p>${s.desc}</p><ul class="serv__tags">${s.tags.map(t => `<li>${t}</li>`).join("")}</ul></div></div>
   </div>`).join("");
-screen.innerHTML = SERVICIOS.map((s, i) => s.mock
-  ? `<div class="${i === 0 ? "on" : ""}">${MOCKS[s.mock]}</div>`
-  : `<img class="${i === 0 ? "on" : ""}" src="${s.shot}" alt="" loading="lazy" />`).join("");
+screen.innerHTML = SERVICIOS.map((s, i) => `<img class="${i === 0 ? "on" : ""}" src="${s.shot}" alt="" loading="lazy" />`).join("");
 function openServ(i) {
   $$(".serv__item", list).forEach((it, k) => {
     it.classList.toggle("open", k === i);

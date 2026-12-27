@@ -18,5 +18,6 @@ window.PORTAFOLIO = [
   { nombre: "Inversiones LMES",  categoria: "Tienda de equipos, herramientas y EPP", url: "https://inversioneslmes.com/", portada: "assets/portfolio/lmes.webp" },
   { nombre: "Green SAC",         categoria: "Tienda de herramientas y EPP",     url: "https://greensac.com.pe/",      portada: "assets/portfolio/greensac.webp" },
   { nombre: "CampoyTex",         categoria: "Catálogo de telas",                url: "https://campoytex.com/catalogo/", portada: "assets/portfolio/campoytex.webp" },
-  { nombre: "MEDISA",            categoria: "Web de enfermería a domicilio",    url: "https://enfermerasenlima.com/", portada: "assets/portfolio/enfermeras.webp" }
+  { nombre: "MEDISA",            categoria: "Web de enfermería a domicilio",    url: "https://enfermerasenlima.com/", portada: "assets/portfolio/enfermeras.webp" },
+  { nombre: "ILIEV",             categoria: "Web y aula virtual de capacitación vial", url: "https://ilievlima.org/", portada: "assets/portfolio/iliev.webp" }
 ];
