@@ -23,5 +23,6 @@ window.PORTAFOLIO = [
   { nombre: "Oscar Cavero",      categoria: "Web inmobiliaria",                 url: "https://oscarcavero.com/",      portada: "assets/portfolio/oscarcavero.webp" },
   { nombre: "Grupo JSM",         categoria: "Alquiler de grupos electrógenos",  url: "https://gruposelectrogenosjsm.com/", portada: "assets/portfolio/jsm.webp" },
   { nombre: "Funeraria Velásquez", categoria: "Web de servicios funerarios",    url: "https://funerariavelasquez.com.pe/", portada: "assets/portfolio/velasquez.webp" },
-  { nombre: "One Company",       categoria: "Web corporativa multilingüe",      url: "https://onecompany.pe/",        portada: "assets/portfolio/onecompany.webp" }
+  { nombre: "One Company",       categoria: "Web corporativa multilingüe",      url: "https://onecompany.pe/",        portada: "assets/portfolio/onecompany.webp" },
+  { nombre: "DMA Vet",           categoria: "Tienda virtual de productos veterinarios", url: "https://dmavetperu.com/", portada: "assets/portfolio/dmavet.webp" }
 ];
